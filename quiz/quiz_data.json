@@ -1,0 +1,422 @@
+{
+    "123": {
+        "history": [
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 2,
+                "stats_by_cat": {
+                    "История": 2,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 4,
+                "stats_by_cat": {
+                    "История": 4,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "легкий",
+                "score_gained": 1,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 1
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "легкий",
+                "score_gained": 1,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 1
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 3
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 3
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 3,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 3,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 3,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 3,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 3,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 15,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 15
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "сложный",
+                "score_gained": 12,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 12,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "сложный",
+                "score_gained": 18,
+                "stats_by_cat": {
+                    "История": 18,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 15,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 15
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "сложный",
+                "score_gained": 0,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "легкий",
+                "score_gained": 8,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 8,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 4,
+                "stats_by_cat": {
+                    "История": 4,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 6,
+                "stats_by_cat": {
+                    "История": 6,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "средний",
+                "score_gained": 8,
+                "stats_by_cat": {
+                    "История": 8,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "средний",
+                "score_gained": 4,
+                "stats_by_cat": {
+                    "История": 4,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "средний",
+                "score_gained": 10,
+                "stats_by_cat": {
+                    "История": 10,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "сложный",
+                "score_gained": 15,
+                "stats_by_cat": {
+                    "История": 15,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "сложный",
+                "score_gained": 18,
+                "stats_by_cat": {
+                    "История": 18,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "легкий",
+                "score_gained": 5,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 5,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "средний",
+                "score_gained": 4,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 4,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "легкий",
+                "score_gained": 7,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 7,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "средний",
+                "score_gained": 14,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 14,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "средний",
+                "score_gained": 12,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 12,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "сложный",
+                "score_gained": 15,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 15,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "сложный",
+                "score_gained": 15,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 15,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "легкий",
+                "score_gained": 5,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 5
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "легкий",
+                "score_gained": 5,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 5
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "средний",
+                "score_gained": 12,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 12
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "средний",
+                "score_gained": 10,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 10
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 9,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 9
+                }
+            },
+            {
+                "category": "Кино",
+                "difficulty": "сложный",
+                "score_gained": 18,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 0,
+                    "Кино": 18
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "легкий",
+                "score_gained": 3,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 3,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "Наука",
+                "difficulty": "средний",
+                "score_gained": 12,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 12,
+                    "Кино": 0
+                }
+            }
+        ],
+        "total_score": 308
+    },
+    "3221": {
+        "history": [
+            {
+                "category": "Наука",
+                "difficulty": "сложный",
+                "score_gained": 12,
+                "stats_by_cat": {
+                    "История": 0,
+                    "Наука": 12,
+                    "Кино": 0
+                }
+            },
+            {
+                "category": "История",
+                "difficulty": "легкий",
+                "score_gained": 7,
+                "stats_by_cat": {
+                    "История": 7,
+                    "Наука": 0,
+                    "Кино": 0
+                }
+            }
+        ],
+        "total_score": 19
+    }
+}
